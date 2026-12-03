@@ -61,7 +61,7 @@ text, tspan {white-space: pre;}
 <tspan x="360" y="78"><tspan class="value">                                             @uWaterloo | Founder @iXORTech</tspan></tspan>
 </text>
 <text x="360" y="96" fill="#24292f" font-size="14px">
-<tspan x="360" y="96">. <tspan class="key">Uptime</tspan>:....................................... <tspan class="value">6 years, 1 months, 20 days</tspan></tspan>
+<tspan x="360" y="96">. <tspan class="key">Uptime</tspan>:........................................ <tspan class="value">6 years, 2 months, 6 days</tspan></tspan>
 </text>
 <text x="360" y="114" fill="#24292f" font-size="14px">
 <tspan x="360" y="114">. <tspan class="key">OS</tspan>:....................... <tspan class="value">macOS 26 Tahoe, Windows 11, Rocky Linux 10 KDE</tspan></tspan>
@@ -103,49 +103,49 @@ text, tspan {white-space: pre;}
 <tspan x="360" y="384"><tspan class="separator">— GitHub Statistics ———————————————————————————————————————————————————————</tspan></tspan>
 </text>
 <text x="360" y="402" fill="#24292f" font-size="14px">
-<tspan x="360" y="402">. <tspan class="key">Repository</tspan>:.......... <tspan class="value">76 (<tspan class="key">Contributed</tspan>: 30)</tspan> | <tspan class="value"><tspan class="key">Stars</tspan>: 1494</tspan> | <tspan class="value"><tspan class="key">Followers</tspan>: 174</tspan></tspan>
+<tspan x="360" y="402">. <tspan class="key">Repository</tspan>:.......... <tspan class="value">80 (<tspan class="key">Contributed</tspan>: 30)</tspan> | <tspan class="value"><tspan class="key">Stars</tspan>: 1496</tspan> | <tspan class="value"><tspan class="key">Followers</tspan>: 174</tspan></tspan>
 </text>
 <text x="360" y="420" fill="#24292f" font-size="14px">
-<tspan x="360" y="420">. <tspan class="key">Commits</tspan>:........................................................... <tspan class="value">4,611</tspan></tspan>
+<tspan x="360" y="420">. <tspan class="key">Commits</tspan>:........................................................... <tspan class="value">4,909</tspan></tspan>
 </text>
 <text x="360" y="438" fill="#24292f" font-size="14px">
-<tspan x="360" y="438">. <tspan class="key">Issues</tspan>:.......................................... <tspan class="value"><tspan class="key">Open</tspan>: <tspan class="green">118</tspan></tspan> | <tspan class="value"><tspan class="key">Closed</tspan>: <tspan class="red">182</tspan></tspan></tspan>
+<tspan x="360" y="438">. <tspan class="key">Issues</tspan>:.......................................... <tspan class="value"><tspan class="key">Open</tspan>: <tspan class="green">118</tspan></tspan> | <tspan class="value"><tspan class="key">Closed</tspan>: <tspan class="red">183</tspan></tspan></tspan>
 </text>
 <text x="360" y="456" fill="#24292f" font-size="14px">
-<tspan x="360" y="456">. <tspan class="key">Pull Requests</tspan>:............. <tspan class="value"><tspan class="key">Open</tspan>: <tspan class="green">1</tspan></tspan> | <tspan class="value"><tspan class="key">Draft</tspan>: <tspan class="gray">2</tspan></tspan> | <tspan class="value"><tspan class="key">Merged</tspan>: <tspan class="purple">391</tspan></tspan> | <tspan class="value"><tspan class="key">Closed</tspan>: <tspan class="red">21</tspan></tspan></tspan>
-</text><g transform="translate(360, 474)">  <rect x="0" y="0" width="99.4" height="10" fill="#3572A5" rx="1"/>  <rect x="99.4022024121657" y="0" width="95.1" height="10" fill="#A97BFF" rx="1"/>  <rect x="194.5464079706345" y="0" width="50.1" height="10" fill="#b07219" rx="1"/>  <rect x="244.6145778710016" y="0" width="42.3" height="10" fill="#89e051" rx="1"/>  <rect x="286.9008914525433" y="0" width="35.7" height="10" fill="#3178c6" rx="1"/>  <rect x="322.5799685369691" y="0" width="35.1" height="10" fill="#dea584" rx="1"/>  <rect x="357.67173571054013" y="0" width="34.1" height="10" fill="#239dad" rx="1"/>  <rect x="391.7357105401154" y="0" width="33.6" height="10" fill="#41b883" rx="1"/>  <rect x="425.3592029365496" y="0" width="18.4" height="10" fill="#f34b7d" rx="1"/>  <rect x="443.71263765076037" y="0" width="17.9" height="10" fill="#e34c26" rx="1"/>  <rect x="461.6255899318301" y="0" width="16.6" height="10" fill="#f1e05a" rx="1"/>  <rect x="478.21709491347667" y="0" width="15.9" height="10" fill="#c6538c" rx="1"/>  <rect x="494.0744625065548" y="0" width="15.9" height="10" fill="#F05138" rx="1"/>  <rect x="509.931830099633" y="0" width="9.3" height="10" fill="#663399" rx="1"/>  <rect x="519.1819611955952" y="0" width="7.8" height="10" fill="#ef7a08" rx="1"/>  <rect x="526.9638175144206" y="0" width="6.3" height="10" fill="#c22d40" rx="1"/>  <rect x="533.2773990561092" y="0" width="2.8" height="10" fill="#555555" rx="1"/>  <rect x="536.0671211326692" y="0" width="2.6" height="10" fill="#ff6347" rx="1"/>  <rect x="538.7100157315156" y="0" width="2.5" height="10" fill="#438eff" rx="1"/>  <rect x="541.2060828526483" y="0" width="2.1" height="10" fill="#a91e50" rx="1"/>  <rect x="543.2616675406399" y="0" width="1.6" height="10" fill="#C1F12E" rx="1"/>  <rect x="544.8767697954904" y="0" width="1.6" height="10" fill="#4298b8" rx="1"/>  <rect x="546.4918720503409" y="0" width="1.5" height="10" fill="#7355dd" rx="1"/>  <rect x="547.9601468274778" y="0" width="1.5" height="10" fill="#00A2FF" rx="1"/>  <rect x="549.4284216046148" y="0" width="1.3" height="10" fill="#427819" rx="1"/>  <rect x="550.749868904038" y="0" width="1.2" height="10" fill="#fcb32c" rx="1"/>  <rect x="551.9244887257474" y="0" width="1.2" height="10" fill="#a52a22" rx="1"/>  <rect x="553.0991085474569" y="0" width="1.0" height="10" fill="#DA3434" rx="1"/>  <rect x="554.1269008914527" y="0" width="1.0" height="10" fill="#3c5caa" rx="1"/>  <rect x="555.1546932354485" y="0" width="1.0" height="10" fill="#e4cc98" rx="1"/>  <rect x="556.1824855794442" y="0" width="1.0" height="10" fill="#6E4C13" rx="1"/></g>
+<tspan x="360" y="456">. <tspan class="key">Pull Requests</tspan>:............. <tspan class="value"><tspan class="key">Open</tspan>: <tspan class="green">0</tspan></tspan> | <tspan class="value"><tspan class="key">Draft</tspan>: <tspan class="gray">2</tspan></tspan> | <tspan class="value"><tspan class="key">Merged</tspan>: <tspan class="purple">395</tspan></tspan> | <tspan class="value"><tspan class="key">Closed</tspan>: <tspan class="red">21</tspan></tspan></tspan>
+</text><g transform="translate(360, 474)">  <rect x="0" y="0" width="117.4" height="10" fill="#A97BFF" rx="1"/>  <rect x="117.40184197770239" y="0" width="91.2" height="10" fill="#3572A5" rx="1"/>  <rect x="208.60882210373245" y="0" width="46.3" height="10" fill="#b07219" rx="1"/>  <rect x="254.89093553078044" y="0" width="43.7" height="10" fill="#dea584" rx="1"/>  <rect x="298.5942801745032" y="0" width="40.3" height="10" fill="#89e051" rx="1"/>  <rect x="338.9045079980611" y="0" width="32.8" height="10" fill="#3178c6" rx="1"/>  <rect x="371.74987881725644" y="0" width="31.6" height="10" fill="#239dad" rx="1"/>  <rect x="403.37372758119244" y="0" width="30.7" height="10" fill="#41b883" rx="1"/>  <rect x="434.0475036354823" y="0" width="17.1" height="10" fill="#f34b7d" rx="1"/>  <rect x="451.14881240911296" y="0" width="16.7" height="10" fill="#e34c26" rx="1"/>  <rect x="467.84294716432385" y="0" width="15.5" height="10" fill="#f1e05a" rx="1"/>  <rect x="483.3155598642754" y="0" width="14.7" height="10" fill="#c6538c" rx="1"/>  <rect x="497.97382452738736" y="0" width="14.7" height="10" fill="#F05138" rx="1"/>  <rect x="512.6320891904993" y="0" width="8.6" height="10" fill="#663399" rx="1"/>  <rect x="521.1827435773146" y="0" width="8.3" height="10" fill="#ef7a08" rx="1"/>  <rect x="529.4619486185167" y="0" width="6.2" height="10" fill="#c22d40" rx="1"/>  <rect x="535.7052835676199" y="0" width="4.2" height="10" fill="#ec915c" rx="1"/>  <rect x="539.9127484246242" y="0" width="2.6" height="10" fill="#555555" rx="1"/>  <rect x="542.4915172079494" y="0" width="2.3" height="10" fill="#438eff" rx="1"/>  <rect x="544.7988366456615" y="0" width="1.6" height="10" fill="#7355dd" rx="1"/>  <rect x="546.4275327193405" y="0" width="1.5" height="10" fill="#C1F12E" rx="1"/>  <rect x="547.9205041202131" y="0" width="1.5" height="10" fill="#4298b8" rx="1"/>  <rect x="549.4134755210856" y="0" width="1.4" height="10" fill="#00A2FF" rx="1"/>  <rect x="550.7707222491515" y="0" width="1.2" height="10" fill="#427819" rx="1"/>  <rect x="551.9922443044109" y="0" width="1.1" height="10" fill="#fcb32c" rx="1"/>  <rect x="553.0780416868636" y="0" width="1.1" height="10" fill="#a52a22" rx="1"/></g>
 <text x="360" y="509" fill="#24292f" font-size="14px">
-<tspan x="360" y="509">  <tspan style="fill:#3572A5">●</tspan> <tspan class="key">Python</tspan>: <tspan class="value">17.8%</tspan> <tspan class="value">677 commits</tspan></tspan>
+<tspan x="360" y="509">  <tspan style="fill:#A97BFF">●</tspan> <tspan class="key">Kotlin</tspan>: <tspan class="value">21.0%</tspan> <tspan class="value">865 commits</tspan></tspan>
 </text>
 <text x="360" y="527" fill="#24292f" font-size="14px">
-<tspan x="360" y="527">  <tspan style="fill:#A97BFF">●</tspan> <tspan class="key">Kotlin</tspan>: <tspan class="value">17.0%</tspan> <tspan class="value">648 commits</tspan></tspan>
+<tspan x="360" y="527">  <tspan style="fill:#3572A5">●</tspan> <tspan class="key">Python</tspan>: <tspan class="value">16.3%</tspan> <tspan class="value">672 commits</tspan></tspan>
 </text>
 <text x="360" y="545" fill="#24292f" font-size="14px">
-<tspan x="360" y="545">  <tspan style="fill:#b07219">●</tspan> <tspan class="key">Java</tspan>: <tspan class="value">8.9%</tspan> <tspan class="value">341 commits</tspan></tspan>
+<tspan x="360" y="545">  <tspan style="fill:#b07219">●</tspan> <tspan class="key">Java</tspan>: <tspan class="value">8.3%</tspan> <tspan class="value">341 commits</tspan></tspan>
 </text>
 <text x="360" y="563" fill="#24292f" font-size="14px">
-<tspan x="360" y="563">  <tspan style="fill:#89e051">●</tspan> <tspan class="key">Shell</tspan>: <tspan class="value">7.6%</tspan> <tspan class="value">288 commits</tspan></tspan>
+<tspan x="360" y="563">  <tspan style="fill:#dea584">●</tspan> <tspan class="key">Rust</tspan>: <tspan class="value">7.8%</tspan> <tspan class="value">322 commits</tspan></tspan>
 </text>
 <text x="360" y="581" fill="#24292f" font-size="14px">
-<tspan x="360" y="581">  <tspan style="fill:#3178c6">●</tspan> <tspan class="key">TypeScript</tspan>: <tspan class="value">6.4%</tspan> <tspan class="value">243 commits</tspan></tspan>
+<tspan x="360" y="581">  <tspan style="fill:#89e051">●</tspan> <tspan class="key">Shell</tspan>: <tspan class="value">7.2%</tspan> <tspan class="value">297 commits</tspan></tspan>
 </text>
 <text x="360" y="599" fill="#24292f" font-size="14px">
-<tspan x="360" y="599">  <tspan style="fill:#dea584">●</tspan> <tspan class="key">Rust</tspan>: <tspan class="value">6.3%</tspan> <tspan class="value">239 commits</tspan></tspan>
+<tspan x="360" y="599">  <tspan style="fill:#3178c6">●</tspan> <tspan class="key">TypeScript</tspan>: <tspan class="value">5.9%</tspan> <tspan class="value">242 commits</tspan></tspan>
 </text>
 <text x="360" y="617" fill="#24292f" font-size="14px">
-<tspan x="360" y="617">  <tspan style="fill:#239dad">●</tspan> <tspan class="key">Typst</tspan>: <tspan class="value">6.1%</tspan> <tspan class="value">232 commits</tspan></tspan>
+<tspan x="360" y="617">  <tspan style="fill:#239dad">●</tspan> <tspan class="key">Typst</tspan>: <tspan class="value">5.6%</tspan> <tspan class="value">233 commits</tspan></tspan>
 </text>
 <text x="360" y="635" fill="#24292f" font-size="14px">
-<tspan x="360" y="635">  <tspan style="fill:#41b883">●</tspan> <tspan class="key">Vue</tspan>: <tspan class="value">6.0%</tspan> <tspan class="value">229 commits</tspan></tspan>
+<tspan x="360" y="635">  <tspan style="fill:#41b883">●</tspan> <tspan class="key">Vue</tspan>: <tspan class="value">5.5%</tspan> <tspan class="value">226 commits</tspan></tspan>
 </text>
 <text x="360" y="653" fill="#24292f" font-size="14px">
-<tspan x="360" y="653">  <tspan style="fill:#f34b7d">●</tspan> <tspan class="key">C++</tspan>: <tspan class="value">3.3%</tspan> <tspan class="value">125 commits</tspan></tspan>
+<tspan x="360" y="653">  <tspan style="fill:#f34b7d">●</tspan> <tspan class="key">C++</tspan>: <tspan class="value">3.1%</tspan> <tspan class="value">126 commits</tspan></tspan>
 </text>
 <text x="360" y="671" fill="#24292f" font-size="14px">
-<tspan x="360" y="671">  <tspan style="fill:#e34c26">●</tspan> <tspan class="key">HTML</tspan>: <tspan class="value">3.2%</tspan> <tspan class="value">122 commits</tspan></tspan>
+<tspan x="360" y="671">  <tspan style="fill:#e34c26">●</tspan> <tspan class="key">HTML</tspan>: <tspan class="value">3.0%</tspan> <tspan class="value">123 commits</tspan></tspan>
 </text>
 <text x="25" y="709" fill="#24292f" class="note">
-<tspan x="25" y="709" class="note">Generated on 2026-12-02 20:27:23 UTC</tspan>
+<tspan x="25" y="709" class="note">Generated on 2026-12-19 04:10:39 UTC</tspan>
 </text>
 <text x="25" y="724" fill="#24292f" class="note">
 <tspan x="25" y="724" class="note">These metrics include private contributions.</tspan>
